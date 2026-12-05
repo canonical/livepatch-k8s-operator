@@ -1,5 +1,7 @@
 # Canonical Livepatch Server (K8s Charm)
 
+> **Deprecated:** This charm has been moved to the [legacy track on Charmhub](https://charmhub.io/canonical-livepatch-server-k8s?channel=legacy). Use the [new Canonical Livepatch operators](https://github.com/canonical/livepatch-server-operators) instead. See the [announcement](https://discourse.ubuntu.com/t/new-canonical-livepatch-machine-and-kubernetes-charms/89895).
+
 [![CharmHub Badge](https://charmhub.io/canonical-livepatch-server-k8s/badge.svg)](https://charmhub.io/canonical-livepatch-server-k8s)
 [![Release](https://github.com/canonical/livepatch-k8s-operator/actions/workflows/publish_charm.yaml/badge.svg)](https://github.com/canonical/livepatch-k8s-operator/actions/workflows/publish_charm.yaml)
 [![Tests](https://github.com/canonical/livepatch-k8s-operator/actions/workflows/test.yaml/badge.svg?branch=main)](https://github.com/canonical/livepatch-k8s-operator/actions/workflows/test.yaml?query=branch%3Amain)
